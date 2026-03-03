@@ -4,6 +4,7 @@ This module uses AI to generate sarcastic commentary on rolls and answer rule qu
 
 ### ⚠️ IMPORTANT DISCLAIMERS
 *   **Your Responsibility:** You are solely responsible for your API accounts and any settings you configure. While some providers offer free tiers, it is your responsibility to ensure you do not enable paid billing unless you intend to. The creators of this module are not responsible for any charges incurred.
+*   **Security:** Never share your API keys with anyone. Treat them like passwords.
 *   **GM Exclusive:** API configuration is restricted to the **Game Master**.
 *   **Data Privacy:** Game context (actor details, roll results, rules) is sent to the AI provider to generate responses.
 
