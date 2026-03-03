@@ -1,6 +1,6 @@
 # How to Configure the AI (M.I.S.S.)
 
-This module uses AI to generate sarcastic commentary on rolls and answer rule questions. You can configure it to use **Google Gemini** and/or **OpenRouter**. It is recommended to configure both to maximize your available free quota.
+This module uses AI to generate sarcastic commentary on rolls. You can configure it to use **Google Gemini** and/or **OpenRouter**. It is recommended to configure both to maximize your available free quota.
 
 ### ⚠️ IMPORTANT DISCLAIMERS
 *   **Your Responsibility:** You are solely responsible for your API accounts and any settings you configure. While some providers offer free tiers, it is your responsibility to ensure you do not enable paid billing unless you intend to. The creators of this module are not responsible for any charges incurred.
