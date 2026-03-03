@@ -24,8 +24,9 @@ Google's Gemini API is fast and currently offers a generous free tier.
     2.  Go to **Game Settings** -> **Configure Settings** -> **Module Settings**.
     3.  Find **Daggerheart: M.I.S.S.** and click the **"AI Providers & Models"** button.
     4.  In the **Gemini** tab, paste your key into the **Gemini API Key** field.
-    5.  (Optional) Add or remove models from the list (e.g., `gemini-2.5-flash`).
-    6.  Click **Save Changes**.
+    5.  Click **Save Changes**.
+
+    *Note: The module comes with a default list of models that rotate automatically to maximize your free quota. You don't need to configure anything else.*
 
 ---
 
@@ -45,5 +46,6 @@ OpenRouter provides access to many different AI models (GPT-4, Claude, DeepSeek,
     3.  Find **Daggerheart: M.I.S.S.** and click the **"AI Providers & Models"** button.
     4.  Switch to the **OpenRouter** tab.
     5.  Paste your key into the **OpenRouter API Key** field.
-    6.  Add the Model IDs you wish to use (e.g., `openai/gpt-4o-mini`, `deepseek/deepseek-r1:free`). You can find IDs on the OpenRouter website.
-    7.  Click **Save Changes**.
+    6.  Click **Save Changes**.
+
+    *Note: The module comes with a default list of free models that rotate automatically to maximize your free quota. You don't need to configure anything else.*
